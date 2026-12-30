@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+proofs.aux
+proofs.fdb_latexmk
+proofs.fls
+proofs.log
+proofs.out
+proofs.toc
+*.synctex.gz

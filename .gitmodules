@@ -1,0 +1,3 @@
+[submodule "external/alpha3-bosonic-action"]
+	path = external/alpha3-bosonic-action
+	url = https://github.com/victorivo4/alpha3-bosonic-action.git
