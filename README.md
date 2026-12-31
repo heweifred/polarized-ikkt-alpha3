@@ -1,6 +1,6 @@
 # polarized-ikkt-alpha3
 
-Companion to *Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges* (Hewei Frederic Jia, 2026): self-contained analytic derivations in [proofs.pdf](proofs.pdf), exact computer-algebra checks in [checks/](checks), and exact data in [data/](data).
+Companion to *Precision test of leading stringy corrections in polarized IKKT holography: a tale of two edges* (Hewei Frederic Jia, [arXiv:2612.49135](https://arxiv.org/abs/2612.49135)): self-contained analytic derivations in [proofs.pdf](proofs.pdf), exact computer-algebra checks in [checks/](checks), and exact data in [data/](data).
 
 ```sh
 git clone --recursive https://github.com/heweifred/polarized-ikkt-alpha3.git && cd polarized-ikkt-alpha3
